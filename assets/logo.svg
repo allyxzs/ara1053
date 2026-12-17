@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1053 logo">
+<rect width="240" height="240" rx="52" fill="#170606"/>
+<path d="M120 28 L196 58 V118 C196 168 162 198 120 214 C78 198 44 168 44 118 V58 Z" fill="none" stroke="#ff5a5a" stroke-width="10"/>
+<g><rect x="78" y="78" width="36" height="36" rx="9" fill="#ff5a5a"/><rect x="126" y="78" width="36" height="36" rx="9" fill="#fb923c"/>
+<rect x="78" y="126" width="36" height="36" rx="9" fill="#4ade80"/><rect x="126" y="126" width="36" height="36" rx="9" fill="#facc15"/></g>
+</svg>

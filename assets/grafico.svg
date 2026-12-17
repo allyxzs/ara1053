@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Severity per waste store">
+<rect width="880" height="460" fill="#170606"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff1f1">ARA 1053 — Severity per waste store (0-10)</text>
+<text x="40" y="109" font-family="monospace" font-size="16" fill="#f3caca">Battery cage</text>
+<rect x="250" y="86" width="314.9" height="36" rx="10" fill="#fb923c"/>
+<text x="576.9" y="109" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.70 high</text>
+<text x="40" y="175" font-family="monospace" font-size="16" fill="#f3caca">Used oil tank</text>
+<rect x="250" y="152" width="305.5" height="36" rx="10" fill="#fb923c"/>
+<text x="567.5" y="175" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.50 high</text>
+<text x="40" y="241" font-family="monospace" font-size="16" fill="#f3caca">Solvent drums</text>
+<rect x="250" y="218" width="296.1" height="36" rx="10" fill="#fb923c"/>
+<text x="558.1" y="241" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.30 high</text>
+<text x="40" y="307" font-family="monospace" font-size="16" fill="#f3caca">Medical waste</text>
+<rect x="250" y="284" width="267.9" height="36" rx="10" fill="#fb923c"/>
+<text x="529.9" y="307" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5.70 high</text>
+<text x="40" y="373" font-family="monospace" font-size="16" fill="#f3caca">Paint store</text>
+<rect x="250" y="350" width="258.5" height="36" rx="10" fill="#fb923c"/>
+<text x="520.5" y="373" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5.50 high</text>
+</svg>
