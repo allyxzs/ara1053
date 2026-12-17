@@ -1,0 +1,17 @@
+{
+  "name": "ara1053-waste-guardian",
+  "version": "1.0.0",
+  "description": "Waste Guardian (Guardi\u00e3o de Res\u00edduos): local containment risk matrix \u2014 hazardous/flammable/biological severity and prevention plan. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
