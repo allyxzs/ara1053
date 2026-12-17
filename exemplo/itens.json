@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "name": "Clinic sharps",
+      "hazardous": 7,
+      "flammable": 1,
+      "biological": 10,
+      "volumeKg": 40,
+      "storageDays": 9,
+      "contained": true
+    },
+    {
+      "name": "Fuel cans",
+      "hazardous": 6,
+      "flammable": 10,
+      "biological": 0,
+      "volumeKg": 180,
+      "storageDays": 50,
+      "contained": false
+    },
+    {
+      "name": "E-waste pallet",
+      "hazardous": 8,
+      "flammable": 3,
+      "biological": 1,
+      "volumeKg": 420,
+      "storageDays": 15,
+      "contained": true
+    }
+  ]
+}
